@@ -12,7 +12,7 @@ const VIDEOS = [
     date: "2026-08-15"
   },
   {
-    url: "https://filmyfly.huas/page-category/42/Web-Series.html",
+    url: "https://filmyfly.haus/
     title: "You can download your favorite web series for free by clicking here",
     category: "WEBSERIES HOMAGE LINK",
     date: "2026-08-13"
